@@ -1,0 +1,23 @@
+version = 1
+revision = 5
+requires-python = ">=3.11, <3.14"
+
+[[package]]
+name = "garmin-fit-sdk"
+version = "21.225.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/90/74a017113eb9298fdbf20ee49c0e77faeffe283db88aa82b0598872790ae/garmin_fit_sdk-21.225.0.tar.gz", hash = "sha256:cb6b76796bb79fad23c4e6d9961cec8aefd1505bb62b42ad894c6dfae60f5dfb", size = 222327, upload-time = "2026-12-29T22:26:41.864Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/64/93/17514bd8f98103f431f3f53d113a201762c3b035b6e1eff9d103027334d9/garmin_fit_sdk-21.225.0-py3-none-any.whl", hash = "sha256:76335417efbd9409bbe850e3ed411325b81f75c68045e2660185a0186bb7c028", size = 244097, upload-time = "2026-12-29T22:26:40.408Z" },
+]
+
+[[package]]
+name = "pacevault"
+version = "0.3.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "garmin-fit-sdk" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "garmin-fit-sdk", specifier = "==21.225.0" }]

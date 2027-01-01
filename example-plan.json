@@ -1,0 +1,8 @@
+{
+  "parent": 0,
+  "week": "2027-01-04",
+  "phase": "Example only",
+  "reason": "Template for testing plan import and display.",
+  "next": "Review recorded laps and perceived effort before deciding on progression.",
+  "sessions": ["Rest","Easy run","Climb","Easy run","Rest","Climb","Easy run"]
+}

@@ -1,0 +1,48 @@
+# Private and coaching databases, journals, WAL files and backups
+*.[sS][qQ][lL][iI][tT][eE]*
+*.[dD][bB]
+*.[dD][bB][.-]*
+*.db3*
+*.sql
+*.dump
+PaceVaultCoach/
+data/
+backups/
+private/
+
+# Original workouts and device exports
+*.[fF][iI][tT]
+*.[gG][pP][xX]
+*.[tT][cC][xX]
+*.[zZ][iI][pP]
+*.fit.gz
+*.csv
+
+# Local reports, coaching drafts and dated weekly plans
+*.html
+weekly_review.txt
+weekly_context.json
+coaching_update.json
+plan.*
+!coach/plan.schema.json
+[0-9][0-9]*[0-9][0-9][0-9][0-9].md
+*.log
+
+# Local secrets and configuration
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+.garmin*
+.aws/
+.codex/
+
+# Python and macOS
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store

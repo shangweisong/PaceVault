@@ -1,0 +1,9 @@
+[project]
+name = "pacevault"
+version = "0.3.0"
+requires-python = ">=3.11,<3.14"
+dependencies = ["garmin-fit-sdk==21.225.0"]
+
+[tool.uv]
+package = false
+no-build = true
