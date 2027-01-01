@@ -1,12 +1,31 @@
 # PaceVault 0.3
 
-A personal Garmin training log and Codex CLI coaching workflow for macOS. Track an April 2027 IPPT goal of 9:20 for 2.4 km alongside two climbing days a week. This release uses one private SQLite database and a replaceable, filtered coaching snapshot.
+![Status: experimental](https://img.shields.io/badge/status-experimental-b45309?style=flat)
+![Platform: macOS](https://img.shields.io/badge/platform-macOS-343d46?style=flat)
+![Python 3.11 to 3.13](https://img.shields.io/badge/Python-3.11%20to%203.13-3776ab?style=flat)
+![Storage: SQLite](https://img.shields.io/badge/storage-SQLite-006e53?style=flat)
+
+I built PaceVault to try out a weekly routine with Garmin workouts, a local training log and Codex. It keeps the full history in a private SQLite database and creates a filtered snapshot for coaching.
+
+> [!CAUTION]
+> PaceVault is a personal experiment. Its examples, reports and AI-generated plans are not sports coaching, medical advice or health guidance.
+
+![PaceVault HTML dashboard showing weekly running distance, past activities and a seven-day plan](docs/dashboard.png)
+
+*Dashboard preview generated entirely from synthetic workouts and a fictional plan.*
 
 **Start here** · [User guide](USER_GUIDE.md) · [Query commands](USER_GUIDE.md#5-query-the-coaching-database) · [Codex prompts](USER_GUIDE.md#6-ask-codex) · [Troubleshooting](USER_GUIDE.md#10-troubleshooting)
 
 ## First five minutes
 
-Unzip into a private folder. Open Terminal in the directory containing `pv`, `pyproject.toml` and `uv.lock`. With Homebrew installed, run the first two commands only for missing tools. Inspect the scripts before entering any key.
+Already have PaceVault? Open Terminal in your existing checkout and skip the clone step. To get a fresh copy, use a GitHub account with repository access and run these commands from a private working directory.
+
+```bash
+git clone https://github.com/shangweisong/PaceVault.git
+cd PaceVault
+```
+
+Run the following from the project root, where `pv`, `pyproject.toml` and `uv.lock` live. Skip either Homebrew command if the tool is already installed. Review the scripts before entering credentials.
 
 ```bash
 brew install uv

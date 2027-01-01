@@ -2,13 +2,21 @@
 
 **Mac · uv · Garmin Connect · Codex CLI**
 
+> [!CAUTION]
+> PaceVault is a personal experiment. Its examples, reports and AI-generated plans are not sports coaching, medical advice or health guidance.
+
 Use this guide from top to bottom for the first run. Each Sunday, return to [the weekly checklist](#8-weekly-checklist). All dates are Singapore dates. The commands use the macOS Terminal. Text in block quotes is a prompt to type inside Codex.
 
 ## 1. Install and check the project
 
-1. Extract the ZIP. Keep it in a private folder outside iCloud Drive, Dropbox and shared repositories. Avoid merging it into an older checkout.
-2. Open Terminal. Type `cd ` with a trailing space, drag the extracted PaceVault folder onto Terminal, and press Return. Run `ls`. You should see `pv`, `sync.py`, `coach`, `pyproject.toml` and `uv.lock`.
-3. Run the commands below. Omit installation commands for tools you already have. Homebrew is required only for the first two lines. See the official [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/) and [Codex CLI guide](https://developers.openai.com/codex/cli/) for alternatives.
+Already have PaceVault? Open Terminal in your existing checkout and skip the clone step. To get a fresh copy, use a GitHub account with repository access and run these commands from a private working directory.
+
+```bash
+git clone https://github.com/shangweisong/PaceVault.git
+cd PaceVault
+```
+
+Run the following from the project root, where `pv`, `pyproject.toml` and `uv.lock` live. Skip either Homebrew command if the tool is already installed. Review the scripts before entering credentials.
 
 ```bash
 brew install uv
@@ -21,7 +29,7 @@ uv sync --locked --python 3.12 --no-build
 
 The install may fetch Python and the pinned Garmin FIT SDK wheel. `./pv` runs the virtual environment's Python in isolated mode, with private file permissions. No shell activation is needed. Never run PaceVault with sudo.
 
-**Upgrading from 0.2** · Close the old version and back up the private directory to encrypted storage. Use the new folder for all commands. Both versions point to the same training database. No migration or repeat backfill is required. The first `prepare` creates the second database.
+**Upgrading from 0.2** · Close the old version and back up the private directory to encrypted storage. Run all commands from the updated checkout. Both versions point to the same training database. No migration or repeat backfill is required. The first `prepare` creates the second database.
 
 ## 2. Try a complete local demo
 
@@ -240,7 +248,7 @@ No archive of original FIT files is created. The importer excludes GPS, device s
 | Symptom | What to check |
 |---|---|
 | pv missing or permission denied | Confirm `pwd` and `ls`. Run `chmod u+x pv` only on the inspected launcher. |
-| Missing virtual environment | Run `uv sync --locked --python 3.12 --no-build` in the extracted folder. |
+| Missing virtual environment | Run `uv sync --locked --python 3.12 --no-build` in the project root. |
 | No snapshot or empty results | Run list, then prepare with the correct date. Demo and personal data are separate. |
 | Unrecognised Codex options | Check `codex --version` and `codex exec --help`. Update your CLI or use the manual workflow. |
 | Query works locally but fails in Codex | Check python3 on PATH and the working directory. Use the manual packet if access remains blocked. |
