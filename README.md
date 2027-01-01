@@ -1,6 +1,7 @@
 # PaceVault 0.3
 
 ![Status: experimental](https://img.shields.io/badge/status-experimental-b45309?style=flat)
+[![License: MIT](https://img.shields.io/badge/license-MIT-006e53?style=flat)](LICENSE)
 ![Platform: macOS](https://img.shields.io/badge/platform-macOS-343d46?style=flat)
 ![Python 3.11 to 3.13](https://img.shields.io/badge/Python-3.11%20to%203.13-3776ab?style=flat)
 ![Storage: SQLite](https://img.shields.io/badge/storage-SQLite-006e53?style=flat)
@@ -82,3 +83,7 @@ The separate `./pv draft` and `./pv import-plan` commands remain available. If y
 - Original FIT archives are discarded by the importer after processing. There is no Bronze archive. Sleep, HRV, automated scheduling, injury prediction and workout uploads are outside this version.
 - Synthetic FIT, privacy checks, plan validation and local query tests ran on Linux with Python 3.12. The CLI flags were checked locally. Your Mac, Garmin account, Keychain and a signed-in Codex plan generation still need a real-world trial.
 - The databases are plaintext. Read-only shell settings reduce write risk but don't guarantee that an agent can only read this snapshot. Do not use the CLI on sensitive data without understanding this limitation.
+
+## License
+
+PaceVault is available under the [MIT License](LICENSE).
